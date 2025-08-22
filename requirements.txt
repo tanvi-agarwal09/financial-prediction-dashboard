@@ -1,0 +1,7 @@
+pandas
+numpy
+pickle
+os
+altair
+scikit-learn
+streamlit

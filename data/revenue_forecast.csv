@@ -1,0 +1,865 @@
+Center,G/L Account,MonthNum,Month,Revenue
+Mav PC 1,Business Promo Incom,1,Jan,-1295109.9743589743
+Mav PC 1,Business Promo Incom,2,Feb,-1134538.6456876458
+Mav PC 1,Business Promo Incom,3,Mar,-973967.317016317
+Mav PC 1,Business Promo Incom,4,Apr,-813395.9883449883
+Mav PC 1,Business Promo Incom,5,May,-652824.6596736596
+Mav PC 1,Business Promo Incom,6,Jun,-492253.331002331
+Mav PC 1,Business Promo Incom,7,Jul,-331682.0023310024
+Mav PC 1,Business Promo Incom,8,Aug,-171110.67365967366
+Mav PC 1,Business Promo Incom,9,Sep,-10539.344988344936
+Mav PC 1,Business Promo Incom,10,Oct,150031.9836829838
+Mav PC 1,Business Promo Incom,11,Nov,310603.3123543123
+Mav PC 1,Business Promo Incom,12,Dec,471174.641025641
+Mav PC 1,Cash Disc Received,1,Jan,-1291773.2692307688
+Mav PC 1,Cash Disc Received,2,Feb,-1132396.2657342653
+Mav PC 1,Cash Disc Received,3,Mar,-973019.262237762
+Mav PC 1,Cash Disc Received,4,Apr,-813642.2587412585
+Mav PC 1,Cash Disc Received,5,May,-654265.2552447551
+Mav PC 1,Cash Disc Received,6,Jun,-494888.2517482517
+Mav PC 1,Cash Disc Received,7,Jul,-335511.2482517483
+Mav PC 1,Cash Disc Received,8,Aug,-176134.2447552448
+Mav PC 1,Cash Disc Received,9,Sep,-16757.241258741356
+Mav PC 1,Cash Disc Received,10,Oct,142619.7622377621
+Mav PC 1,Cash Disc Received,11,Nov,301996.76573426556
+Mav PC 1,Cash Disc Received,12,Dec,461373.7692307688
+Mav PC 1,Cash Excess,1,Jan,-1251311.5897435895
+Mav PC 1,Cash Excess,2,Feb,-1093371.7855477852
+Mav PC 1,Cash Excess,3,Mar,-935431.9813519812
+Mav PC 1,Cash Excess,4,Apr,-777492.177156177
+Mav PC 1,Cash Excess,5,May,-619552.3729603728
+Mav PC 1,Cash Excess,6,Jun,-461612.5687645688
+Mav PC 1,Cash Excess,7,Jul,-303672.7645687645
+Mav PC 1,Cash Excess,8,Aug,-145732.96037296043
+Mav PC 1,Cash Excess,9,Sep,12206.843822843628
+Mav PC 1,Cash Excess,10,Oct,170146.64801864792
+Mav PC 1,Cash Excess,11,Nov,328086.452214452
+Mav PC 1,Cash Excess,12,Dec,486026.256410256
+Mav PC 1,Commission Received,1,Jan,-1319503.2435897435
+Mav PC 1,Commission Received,2,Feb,-1152562.9568764567
+Mav PC 1,Commission Received,3,Mar,-985622.6701631701
+Mav PC 1,Commission Received,4,Apr,-818682.3834498834
+Mav PC 1,Commission Received,5,May,-651742.0967365968
+Mav PC 1,Commission Received,6,Jun,-484801.8100233101
+Mav PC 1,Commission Received,7,Jul,-317861.5233100236
+Mav PC 1,Commission Received,8,Aug,-150921.23659673682
+Mav PC 1,Commission Received,9,Sep,16019.050116549945
+Mav PC 1,Commission Received,10,Oct,182959.33682983648
+Mav PC 1,Commission Received,11,Nov,349899.623543123
+Mav PC 1,Commission Received,12,Dec,516839.9102564098
+Mav PC 1,Disc or Reb Received,1,Jan,-1318066.7948717948
+Mav PC 1,Disc or Reb Received,2,Feb,-1159639.847319347
+Mav PC 1,Disc or Reb Received,3,Mar,-1001212.8997668996
+Mav PC 1,Disc or Reb Received,4,Apr,-842785.9522144521
+Mav PC 1,Disc or Reb Received,5,May,-684359.0046620045
+Mav PC 1,Disc or Reb Received,6,Jun,-525932.0571095571
+Mav PC 1,Disc or Reb Received,7,Jul,-367505.1095571094
+Mav PC 1,Disc or Reb Received,8,Aug,-209078.16200466198
+Mav PC 1,Disc or Reb Received,9,Sep,-50651.21445221454
+Mav PC 1,Disc or Reb Received,10,Oct,107775.73310023313
+Mav PC 1,Disc or Reb Received,11,Nov,266202.6806526806
+Mav PC 1,Disc or Reb Received,12,Dec,424629.628205128
+Mav PC 1,Distribution Income,1,Jan,-1300549.1025641025
+Mav PC 1,Distribution Income,2,Feb,-1141477.3263403263
+Mav PC 1,Distribution Income,3,Mar,-982405.5501165501
+Mav PC 1,Distribution Income,4,Apr,-823333.7738927739
+Mav PC 1,Distribution Income,5,May,-664261.9976689977
+Mav PC 1,Distribution Income,6,Jun,-505190.22144522145
+Mav PC 1,Distribution Income,7,Jul,-346118.4452214453
+Mav PC 1,Distribution Income,8,Aug,-187046.66899766913
+Mav PC 1,Distribution Income,9,Sep,-27974.892773892963
+Mav PC 1,Distribution Income,10,Oct,131096.8834498832
+Mav PC 1,Distribution Income,11,Nov,290168.65967365936
+Mav PC 1,Distribution Income,12,Dec,449240.43589743576
+Mav PC 1,Dom. Sales Returns,1,Jan,-39692311.07320513
+Mav PC 1,Dom. Sales Returns,2,Feb,-25551763.75974359
+Mav PC 1,Dom. Sales Returns,3,Mar,-11411216.446282052
+Mav PC 1,Dom. Sales Returns,4,Apr,2729330.867179483
+Mav PC 1,Dom. Sales Returns,5,May,16869878.180641018
+Mav PC 1,Dom. Sales Returns,6,Jun,31010425.49410256
+Mav PC 1,Dom. Sales Returns,7,Jul,45150972.80756409
+Mav PC 1,Dom. Sales Returns,8,Aug,59291520.12102563
+Mav PC 1,Dom. Sales Returns,9,Sep,73432067.43448716
+Mav PC 1,Dom. Sales Returns,10,Oct,87572614.7479487
+Mav PC 1,Dom. Sales Returns,11,Nov,101713162.06141025
+Mav PC 1,Dom. Sales Returns,12,Dec,115853709.37487179
+Mav PC 1,Domestic Sales,1,Jan,11113386.47192309
+Mav PC 1,Domestic Sales,2,Feb,21906937.25839162
+Mav PC 1,Domestic Sales,3,Mar,32700488.044860147
+Mav PC 1,Domestic Sales,4,Apr,43494038.831328675
+Mav PC 1,Domestic Sales,5,May,54287589.6177972
+Mav PC 1,Domestic Sales,6,Jun,65081140.40426573
+Mav PC 1,Domestic Sales,7,Jul,75874691.19073425
+Mav PC 1,Domestic Sales,8,Aug,86668241.97720279
+Mav PC 1,Domestic Sales,9,Sep,97461792.76367132
+Mav PC 1,Domestic Sales,10,Oct,108255343.55013984
+Mav PC 1,Domestic Sales,11,Nov,119048894.33660837
+Mav PC 1,Domestic Sales,12,Dec,129842445.1230769
+Mav PC 1,Export Sales,1,Jan,6098551.679487206
+Mav PC 1,Export Sales,2,Feb,17945583.202913776
+Mav PC 1,Export Sales,3,Mar,29792614.726340346
+Mav PC 1,Export Sales,4,Apr,41639646.249766916
+Mav PC 1,Export Sales,5,May,53486677.773193486
+Mav PC 1,Export Sales,6,Jun,65333709.296620056
+Mav PC 1,Export Sales,7,Jul,77180740.82004663
+Mav PC 1,Export Sales,8,Aug,89027772.3434732
+Mav PC 1,Export Sales,9,Sep,100874803.86689976
+Mav PC 1,Export Sales,10,Oct,112721835.39032634
+Mav PC 1,Export Sales,11,Nov,124568866.91375291
+Mav PC 1,Export Sales,12,Dec,136415898.43717948
+Mav PC 1,Export Sales Returns,1,Jan,-39920495.190256394
+Mav PC 1,Export Sales Returns,2,Feb,-25819056.273997657
+Mav PC 1,Export Sales Returns,3,Mar,-11717617.35773892
+Mav PC 1,Export Sales Returns,4,Apr,2383821.558519818
+Mav PC 1,Export Sales Returns,5,May,16485260.474778555
+Mav PC 1,Export Sales Returns,6,Jun,30586699.391037293
+Mav PC 1,Export Sales Returns,7,Jul,44688138.30729603
+Mav PC 1,Export Sales Returns,8,Aug,58789577.22355477
+Mav PC 1,Export Sales Returns,9,Sep,72891016.13981351
+Mav PC 1,Export Sales Returns,10,Oct,86992455.05607224
+Mav PC 1,Export Sales Returns,11,Nov,101093893.97233096
+Mav PC 1,Export Sales Returns,12,Dec,115195332.88858971
+Mav PC 1,Gross Sales,1,Jan,27049765.228333354
+Mav PC 1,Gross Sales,2,Feb,61006066.29696971
+Mav PC 1,Gross Sales,3,Mar,94962367.36560607
+Mav PC 1,Gross Sales,4,Apr,128918668.43424243
+Mav PC 1,Gross Sales,5,May,162874969.5028788
+Mav PC 1,Gross Sales,6,Jun,196831270.57151514
+Mav PC 1,Gross Sales,7,Jul,230787571.6401515
+Mav PC 1,Gross Sales,8,Aug,264743872.70878786
+Mav PC 1,Gross Sales,9,Sep,298700173.7774242
+Mav PC 1,Gross Sales,10,Oct,332656474.8460606
+Mav PC 1,Gross Sales,11,Nov,366612775.91469693
+Mav PC 1,Gross Sales,12,Dec,400569076.9833333
+Mav PC 1,Income From Brd magt,1,Jan,-1313842.3461538458
+Mav PC 1,Income From Brd magt,2,Feb,-1151513.7832167828
+Mav PC 1,Income From Brd magt,3,Mar,-989185.2202797201
+Mav PC 1,Income From Brd magt,4,Apr,-826856.6573426572
+Mav PC 1,Income From Brd magt,5,May,-664528.0944055943
+Mav PC 1,Income From Brd magt,6,Jun,-502199.53146853147
+Mav PC 1,Income From Brd magt,7,Jul,-339870.96853146865
+Mav PC 1,Income From Brd magt,8,Aug,-177542.40559440572
+Mav PC 1,Income From Brd magt,9,Sep,-15213.842657342786
+Mav PC 1,Income From Brd magt,10,Oct,147114.72027972015
+Mav PC 1,Income From Brd magt,11,Nov,309443.28321678285
+Mav PC 1,Income From Brd magt,12,Dec,471771.8461538458
+Mav PC 1,Income From Delivery,1,Jan,-1352119.6666666665
+Mav PC 1,Income From Delivery,2,Feb,-1185768.0757575757
+Mav PC 1,Income From Delivery,3,Mar,-1019416.4848484847
+Mav PC 1,Income From Delivery,4,Apr,-853064.8939393939
+Mav PC 1,Income From Delivery,5,May,-686713.3030303031
+Mav PC 1,Income From Delivery,6,Jun,-520361.71212121216
+Mav PC 1,Income From Delivery,7,Jul,-354010.12121212133
+Mav PC 1,Income From Delivery,8,Aug,-187658.5303030305
+Mav PC 1,Income From Delivery,9,Sep,-21306.939393939683
+Mav PC 1,Income From Delivery,10,Oct,145044.65151515114
+Mav PC 1,Income From Delivery,11,Nov,311396.24242424197
+Mav PC 1,Income From Delivery,12,Dec,477747.833333333
+Mav PC 1,Income From Investmets,1,Jan,-1267812.3974358975
+Mav PC 1,Income From Investmets,2,Feb,-1112758.3100233101
+Mav PC 1,Income From Investmets,3,Mar,-957704.2226107226
+Mav PC 1,Income From Investmets,4,Apr,-802650.1351981353
+Mav PC 1,Income From Investmets,5,May,-647596.0477855479
+Mav PC 1,Income From Investmets,6,Jun,-492541.9603729604
+Mav PC 1,Income From Investmets,7,Jul,-337487.87296037306
+Mav PC 1,Income From Investmets,8,Aug,-182433.7855477857
+Mav PC 1,Income From Investmets,9,Sep,-27379.698135198327
+Mav PC 1,Income From Investmets,10,Oct,127674.38927738904
+Mav PC 1,Income From Investmets,11,Nov,282728.4766899764
+Mav PC 1,Income From Investmets,12,Dec,437782.564102564
+Mav PC 1,Income From Loading,1,Jan,-1270455.8846153843
+Mav PC 1,Income From Loading,2,Feb,-1113976.5874125871
+Mav PC 1,Income From Loading,3,Mar,-957497.29020979
+Mav PC 1,Income From Loading,4,Apr,-801017.9930069929
+Mav PC 1,Income From Loading,5,May,-644538.6958041957
+Mav PC 1,Income From Loading,6,Jun,-488059.39860139857
+Mav PC 1,Income From Loading,7,Jul,-331580.10139860143
+Mav PC 1,Income From Loading,8,Aug,-175100.8041958043
+Mav PC 1,Income From Loading,9,Sep,-18621.506993007148
+Mav PC 1,Income From Loading,10,Oct,137857.79020979
+Mav PC 1,Income From Loading,11,Nov,294337.08741258713
+Mav PC 1,Income From Loading,12,Dec,450816.3846153843
+Mav PC 1,Income From Storage,1,Jan,-1288928.4358974358
+Mav PC 1,Income From Storage,2,Feb,-1130094.5233100234
+Mav PC 1,Income From Storage,3,Mar,-971260.6107226107
+Mav PC 1,Income From Storage,4,Apr,-812426.6981351981
+Mav PC 1,Income From Storage,5,May,-653592.7855477855
+Mav PC 1,Income From Storage,6,Jun,-494758.87296037294
+Mav PC 1,Income From Storage,7,Jul,-335924.9603729604
+Mav PC 1,Income From Storage,8,Aug,-177091.0477855478
+Mav PC 1,Income From Storage,9,Sep,-18257.13519813516
+Mav PC 1,Income From Storage,10,Oct,140576.77738927747
+Mav PC 1,Income From Storage,11,Nov,299410.6899766899
+Mav PC 1,Income From Storage,12,Dec,458244.6025641025
+Mav PC 1,Income from Bank Returns,1,Jan,-1228850.9999999998
+Mav PC 1,Income from Bank Returns,2,Feb,-1079259.9545454544
+Mav PC 1,Income from Bank Returns,3,Mar,-929668.909090909
+Mav PC 1,Income from Bank Returns,4,Apr,-780077.8636363635
+Mav PC 1,Income from Bank Returns,5,May,-630486.8181818181
+Mav PC 1,Income from Bank Returns,6,Jun,-480895.7727272727
+Mav PC 1,Income from Bank Returns,7,Jul,-331304.7272727273
+Mav PC 1,Income from Bank Returns,8,Aug,-181713.68181818188
+Mav PC 1,Income from Bank Returns,9,Sep,-32122.63636363647
+Mav PC 1,Income from Bank Returns,10,Oct,117468.40909090894
+Mav PC 1,Income from Bank Returns,11,Nov,267059.45454545435
+Mav PC 1,Income from Bank Returns,12,Dec,416650.49999999977
+Mav PC 1,Inter Co Sales,1,Jan,9837827.076923097
+Mav PC 1,Inter Co Sales,2,Feb,21153545.83566435
+Mav PC 1,Inter Co Sales,3,Mar,32469264.594405606
+Mav PC 1,Inter Co Sales,4,Apr,43784983.35314686
+Mav PC 1,Inter Co Sales,5,May,55100702.11188811
+Mav PC 1,Inter Co Sales,6,Jun,66416420.87062937
+Mav PC 1,Inter Co Sales,7,Jul,77732139.62937061
+Mav PC 1,Inter Co Sales,8,Aug,89047858.38811187
+Mav PC 1,Inter Co Sales,9,Sep,100363577.14685313
+Mav PC 1,Inter Co Sales,10,Oct,111679295.90559438
+Mav PC 1,Inter Co Sales,11,Nov,122995014.66433564
+Mav PC 1,Inter Co Sales,12,Dec,134310733.4230769
+Mav PC 1,Interest Income,1,Jan,-1285585.0128205125
+Mav PC 1,Interest Income,2,Feb,-1133232.5407925406
+Mav PC 1,Interest Income,3,Mar,-980880.0687645687
+Mav PC 1,Interest Income,4,Apr,-828527.5967365967
+Mav PC 1,Interest Income,5,May,-676175.1247086247
+Mav PC 1,Interest Income,6,Jun,-523822.6526806527
+Mav PC 1,Interest Income,7,Jul,-371470.1806526806
+Mav PC 1,Interest Income,8,Aug,-219117.7086247087
+Mav PC 1,Interest Income,9,Sep,-66765.23659673682
+Mav PC 1,Interest Income,10,Oct,85587.23543123528
+Mav PC 1,Interest Income,11,Nov,237939.7074592074
+Mav PC 1,Interest Income,12,Dec,390292.17948717927
+Mav PC 1,Listing Fee Income,1,Jan,-1241159.346153846
+Mav PC 1,Listing Fee Income,2,Feb,-1086784.6468531466
+Mav PC 1,Listing Fee Income,3,Mar,-932409.9475524474
+Mav PC 1,Listing Fee Income,4,Apr,-778035.2482517482
+Mav PC 1,Listing Fee Income,5,May,-623660.5489510489
+Mav PC 1,Listing Fee Income,6,Jun,-469285.8496503497
+Mav PC 1,Listing Fee Income,7,Jul,-314911.1503496503
+Mav PC 1,Listing Fee Income,8,Aug,-160536.45104895113
+Mav PC 1,Listing Fee Income,9,Sep,-6161.7517482519615
+Mav PC 1,Listing Fee Income,10,Oct,148212.94755244744
+Mav PC 1,Listing Fee Income,11,Nov,302587.6468531466
+Mav PC 1,Listing Fee Income,12,Dec,456962.3461538458
+Mav PC 1,Misc. Income,1,Jan,-1260997.4999999995
+Mav PC 1,Misc. Income,2,Feb,-1110980.9999999995
+Mav PC 1,Misc. Income,3,Mar,-960964.4999999998
+Mav PC 1,Misc. Income,4,Apr,-810947.9999999998
+Mav PC 1,Misc. Income,5,May,-660931.4999999998
+Mav PC 1,Misc. Income,6,Jun,-510914.9999999999
+Mav PC 1,Misc. Income,7,Jul,-360898.5
+Mav PC 1,Misc. Income,8,Aug,-210882.0
+Mav PC 1,Misc. Income,9,Sep,-60865.5
+Mav PC 1,Misc. Income,10,Oct,89151.0
+Mav PC 1,Misc. Income,11,Nov,239167.49999999977
+Mav PC 1,Misc. Income,12,Dec,389183.99999999977
+Mav PC 1,Net Sales,1,Jan,106662571.49179487
+Mav PC 1,Net Sales,2,Feb,112376886.33071095
+Mav PC 1,Net Sales,3,Mar,118091201.16962704
+Mav PC 1,Net Sales,4,Apr,123805516.00854312
+Mav PC 1,Net Sales,5,May,129519830.8474592
+Mav PC 1,Net Sales,6,Jun,135234145.6863753
+Mav PC 1,Net Sales,7,Jul,140948460.52529138
+Mav PC 1,Net Sales,8,Aug,146662775.36420745
+Mav PC 1,Net Sales,9,Sep,152377090.2031235
+Mav PC 1,Net Sales,10,Oct,158091405.0420396
+Mav PC 1,Net Sales,11,Nov,163805719.8809557
+Mav PC 1,Net Sales,12,Dec,169520034.71987176
+Mav PC 1,Other Income,1,Jan,-30847189.23076923
+Mav PC 1,Other Income,2,Feb,-27057883.870629366
+Mav PC 1,Other Income,3,Mar,-23268578.51048951
+Mav PC 1,Other Income,4,Apr,-19479273.150349647
+Mav PC 1,Other Income,5,May,-15689967.790209789
+Mav PC 1,Other Income,6,Jun,-11900662.43006993
+Mav PC 1,Other Income,7,Jul,-8111357.069930069
+Mav PC 1,Other Income,8,Aug,-4322051.709790211
+Mav PC 1,Other Income,9,Sep,-532746.3496503532
+Mav PC 1,Other Income,10,Oct,3256559.0104895085
+Mav PC 1,Other Income,11,Nov,7045864.37062937
+Mav PC 1,Other Income,12,Dec,10835169.730769224
+Mav PC 1,Other Income - Non-Operational,1,Jan,-20503193.128205128
+Mav PC 1,Other Income - Non-Operational,2,Feb,-17987173.862470865
+Mav PC 1,Other Income - Non-Operational,3,Mar,-15471154.596736599
+Mav PC 1,Other Income - Non-Operational,4,Apr,-12955135.331002332
+Mav PC 1,Other Income - Non-Operational,5,May,-10439116.065268066
+Mav PC 1,Other Income - Non-Operational,6,Jun,-7923096.799533801
+Mav PC 1,Other Income - Non-Operational,7,Jul,-5407077.5337995365
+Mav PC 1,Other Income - Non-Operational,8,Aug,-2891058.26806527
+Mav PC 1,Other Income - Non-Operational,9,Sep,-375039.00233100355
+Mav PC 1,Other Income - Non-Operational,10,Oct,2140980.263403263
+Mav PC 1,Other Income - Non-Operational,11,Nov,4656999.529137526
+Mav PC 1,Other Income - Non-Operational,12,Dec,7173018.794871792
+Mav PC 1,Other Income - Operational,1,Jan,-7707051.23076923
+Mav PC 1,Other Income - Operational,2,Feb,-6754405.188811188
+Mav PC 1,Other Income - Operational,3,Mar,-5801759.146853146
+Mav PC 1,Other Income - Operational,4,Apr,-4849113.104895104
+Mav PC 1,Other Income - Operational,5,May,-3896467.0629370622
+Mav PC 1,Other Income - Operational,6,Jun,-2943821.0209790207
+Mav PC 1,Other Income - Operational,7,Jul,-1991174.9790209783
+Mav PC 1,Other Income - Operational,8,Aug,-1038528.9370629368
+Mav PC 1,Other Income - Operational,9,Sep,-85882.89510489441
+Mav PC 1,Other Income - Operational,10,Oct,866763.1468531471
+Mav PC 1,Other Income - Operational,11,Nov,1819409.1888111886
+Mav PC 1,Other Income - Operational,12,Dec,2772055.23076923
+Mav PC 1,Other Income - Vendor Rebate,1,Jan,-2636944.8717948715
+Mav PC 1,Other Income - Vendor Rebate,2,Feb,-2316304.819347319
+Mav PC 1,Other Income - Vendor Rebate,3,Mar,-1995664.7668997666
+Mav PC 1,Other Income - Vendor Rebate,4,Apr,-1675024.7144522143
+Mav PC 1,Other Income - Vendor Rebate,5,May,-1354384.662004662
+Mav PC 1,Other Income - Vendor Rebate,6,Jun,-1033744.6095571094
+Mav PC 1,Other Income - Vendor Rebate,7,Jul,-713104.5571095571
+Mav PC 1,Other Income - Vendor Rebate,8,Aug,-392464.50466200477
+Mav PC 1,Other Income - Vendor Rebate,9,Sep,-71824.45221445244
+Mav PC 1,Other Income - Vendor Rebate,10,Oct,248815.6002330999
+Mav PC 1,Other Income - Vendor Rebate,11,Nov,569455.6526806522
+Mav PC 1,Other Income - Vendor Rebate,12,Dec,890095.705128205
+Mav PC 1,Other Vendor Support,1,Jan,-1213307.4487179485
+Mav PC 1,Other Vendor Support,2,Feb,-1063134.3822843821
+Mav PC 1,Other Vendor Support,3,Mar,-912961.3158508157
+Mav PC 1,Other Vendor Support,4,Apr,-762788.2494172493
+Mav PC 1,Other Vendor Support,5,May,-612615.182983683
+Mav PC 1,Other Vendor Support,6,Jun,-462442.11655011657
+Mav PC 1,Other Vendor Support,7,Jul,-312269.0501165502
+Mav PC 1,Other Vendor Support,8,Aug,-162095.9836829838
+Mav PC 1,Other Vendor Support,9,Sep,-11922.917249417398
+Mav PC 1,Other Vendor Support,10,Oct,138250.149184149
+Mav PC 1,Other Vendor Support,11,Nov,288423.2156177154
+Mav PC 1,Other Vendor Support,12,Dec,438596.28205128177
+Mav PC 1,Prior Period Income,1,Jan,-1247805.461538461
+Mav PC 1,Prior Period Income,2,Feb,-1095477.65034965
+Mav PC 1,Prior Period Income,3,Mar,-943149.8391608389
+Mav PC 1,Prior Period Income,4,Apr,-790822.0279720278
+Mav PC 1,Prior Period Income,5,May,-638494.2167832167
+Mav PC 1,Prior Period Income,6,Jun,-486166.4055944055
+Mav PC 1,Prior Period Income,7,Jul,-333838.5944055945
+Mav PC 1,Prior Period Income,8,Aug,-181510.7832167833
+Mav PC 1,Prior Period Income,9,Sep,-29182.972027972108
+Mav PC 1,Prior Period Income,10,Oct,123144.83916083886
+Mav PC 1,Prior Period Income,11,Nov,275472.65034965007
+Mav PC 1,Prior Period Income,12,Dec,427800.46153846127
+Mav PC 1,Profit - Asset Sale,1,Jan,-1293478.3589743588
+Mav PC 1,Profit - Asset Sale,2,Feb,-1134231.6421911418
+Mav PC 1,Profit - Asset Sale,3,Mar,-974984.9254079252
+Mav PC 1,Profit - Asset Sale,4,Apr,-815738.2086247085
+Mav PC 1,Profit - Asset Sale,5,May,-656491.4918414918
+Mav PC 1,Profit - Asset Sale,6,Jun,-497244.775058275
+Mav PC 1,Profit - Asset Sale,7,Jul,-337998.05827505817
+Mav PC 1,Profit - Asset Sale,8,Aug,-178751.34149184148
+Mav PC 1,Profit - Asset Sale,9,Sep,-19504.62470862479
+Mav PC 1,Profit - Asset Sale,10,Oct,139742.0920745919
+Mav PC 1,Profit - Asset Sale,11,Nov,298988.8088578088
+Mav PC 1,Profit - Asset Sale,12,Dec,458235.5256410255
+Mav PC 1,Rebate Income,1,Jan,-1318878.0769230768
+Mav PC 1,Rebate Income,2,Feb,-1156664.9720279719
+Mav PC 1,Rebate Income,3,Mar,-994451.8671328671
+Mav PC 1,Rebate Income,4,Apr,-832238.7622377622
+Mav PC 1,Rebate Income,5,May,-670025.6573426573
+Mav PC 1,Rebate Income,6,Jun,-507812.55244755256
+Mav PC 1,Rebate Income,7,Jul,-345599.4475524477
+Mav PC 1,Rebate Income,8,Aug,-183386.3426573428
+Mav PC 1,Rebate Income,9,Sep,-21173.2377622379
+Mav PC 1,Rebate Income,10,Oct,141039.867132867
+Mav PC 1,Rebate Income,11,Nov,303252.9720279719
+Mav PC 1,Rebate Income,12,Dec,465466.0769230765
+Mav PC 1,Rent Received - Inte,1,Jan,-1275482.179487179
+Mav PC 1,Rent Received - Inte,2,Feb,-1121565.1620046617
+Mav PC 1,Rent Received - Inte,3,Mar,-967648.1445221442
+Mav PC 1,Rent Received - Inte,4,Apr,-813731.1270396268
+Mav PC 1,Rent Received - Inte,5,May,-659814.1095571094
+Mav PC 1,Rent Received - Inte,6,Jun,-505897.0920745919
+Mav PC 1,Rent Received - Inte,7,Jul,-351980.0745920746
+Mav PC 1,Rent Received - Inte,8,Aug,-198063.0571095571
+Mav PC 1,Rent Received - Inte,9,Sep,-44146.03962703957
+Mav PC 1,Rent Received - Inte,10,Oct,109770.97785547771
+Mav PC 1,Rent Received - Inte,11,Nov,263687.99533799523
+Mav PC 1,Rent Received - Inte,12,Dec,417605.01282051275
+Mav PC 1,Revenue - FA Sale,1,Jan,-1263626.974358974
+Mav PC 1,Revenue - FA Sale,2,Feb,-1111771.9184149182
+Mav PC 1,Revenue - FA Sale,3,Mar,-959916.8624708623
+Mav PC 1,Revenue - FA Sale,4,Apr,-808061.8065268064
+Mav PC 1,Revenue - FA Sale,5,May,-656206.7505827505
+Mav PC 1,Revenue - FA Sale,6,Jun,-504351.69463869464
+Mav PC 1,Revenue - FA Sale,7,Jul,-352496.6386946386
+Mav PC 1,Revenue - FA Sale,8,Aug,-200641.58275058283
+Mav PC 1,Revenue - FA Sale,9,Sep,-48786.52680652705
+Mav PC 1,Revenue - FA Sale,10,Oct,103068.52913752897
+Mav PC 1,Revenue - FA Sale,11,Nov,254923.58508158498
+Mav PC 1,Revenue - FA Sale,12,Dec,406778.64102564077
+Mav PC 1,Sales Return,1,Jan,-79612806.2634615
+Mav PC 1,Sales Return,2,Feb,-51370820.03374122
+Mav PC 1,Sales Return,3,Mar,-23128833.80402094
+Mav PC 1,Sales Return,4,Apr,5113152.425699323
+Mav PC 1,Sales Return,5,May,33355138.655419588
+Mav PC 1,Sales Return,6,Jun,61597124.88513988
+Mav PC 1,Sales Return,7,Jul,89839111.11486015
+Mav PC 1,Sales Return,8,Aug,118081097.34458041
+Mav PC 1,Sales Return,9,Sep,146323083.57430068
+Mav PC 1,Sales Return,10,Oct,174565069.80402094
+Mav PC 1,Sales Return,11,Nov,202807056.03374124
+Mav PC 1,Sales Return,12,Dec,231049042.26346153
+Mav PC 1,Service Income,1,Jan,-1321118.2307692305
+Mav PC 1,Service Income,2,Feb,-1156680.4160839159
+Mav PC 1,Service Income,3,Mar,-992242.6013986013
+Mav PC 1,Service Income,4,Apr,-827804.7867132867
+Mav PC 1,Service Income,5,May,-663366.972027972
+Mav PC 1,Service Income,6,Jun,-498929.15734265745
+Mav PC 1,Service Income,7,Jul,-334491.3426573428
+Mav PC 1,Service Income,8,Aug,-170053.52797202813
+Mav PC 1,Service Income,9,Sep,-5615.713286713464
+Mav PC 1,Service Income,10,Oct,158822.1013986012
+Mav PC 1,Service Income,11,Nov,323259.91608391586
+Mav PC 1,Service Income,12,Dec,487697.7307692303
+Mav PC 1,Shelf Rental Income,1,Jan,-1334957.846153846
+Mav PC 1,Shelf Rental Income,2,Feb,-1168656.692307692
+Mav PC 1,Shelf Rental Income,3,Mar,-1002355.5384615383
+Mav PC 1,Shelf Rental Income,4,Apr,-836054.3846153845
+Mav PC 1,Shelf Rental Income,5,May,-669753.2307692308
+Mav PC 1,Shelf Rental Income,6,Jun,-503452.0769230769
+Mav PC 1,Shelf Rental Income,7,Jul,-337150.923076923
+Mav PC 1,Shelf Rental Income,8,Aug,-170849.76923076925
+Mav PC 1,Shelf Rental Income,9,Sep,-4548.615384615492
+Mav PC 1,Shelf Rental Income,10,Oct,161752.53846153826
+Mav PC 1,Shelf Rental Income,11,Nov,328053.69230769225
+Mav PC 1,Shelf Rental Income,12,Dec,494354.846153846
+Mav PC 1,Visibility Charges Income,1,Jan,-1292469.0897435895
+Mav PC 1,Visibility Charges Income,2,Feb,-1131344.7855477852
+Mav PC 1,Visibility Charges Income,3,Mar,-970220.4813519812
+Mav PC 1,Visibility Charges Income,4,Apr,-809096.177156177
+Mav PC 1,Visibility Charges Income,5,May,-647971.8729603728
+Mav PC 1,Visibility Charges Income,6,Jun,-486847.5687645688
+Mav PC 1,Visibility Charges Income,7,Jul,-325723.2645687645
+Mav PC 1,Visibility Charges Income,8,Aug,-164598.96037296043
+Mav PC 1,Visibility Charges Income,9,Sep,-3474.656177156372
+Mav PC 1,Visibility Charges Income,10,Oct,157649.64801864792
+Mav PC 1,Visibility Charges Income,11,Nov,318773.952214452
+Mav PC 1,Visibility Charges Income,12,Dec,479898.256410256
+Mav PC 2,Business Promo Incom,1,Jan,-1321860.2435897435
+Mav PC 2,Business Promo Incom,2,Feb,-1160654.865967366
+Mav PC 2,Business Promo Incom,3,Mar,-999449.4883449883
+Mav PC 2,Business Promo Incom,4,Apr,-838244.1107226107
+Mav PC 2,Business Promo Incom,5,May,-677038.7331002331
+Mav PC 2,Business Promo Incom,6,Jun,-515833.35547785554
+Mav PC 2,Business Promo Incom,7,Jul,-354627.97785547795
+Mav PC 2,Business Promo Incom,8,Aug,-193422.60023310035
+Mav PC 2,Business Promo Incom,9,Sep,-32217.22261072276
+Mav PC 2,Business Promo Incom,10,Oct,128988.15501165483
+Mav PC 2,Business Promo Incom,11,Nov,290193.5326340324
+Mav PC 2,Business Promo Incom,12,Dec,451398.91025641
+Mav PC 2,Cash Disc Received,1,Jan,-1280153.7307692305
+Mav PC 2,Cash Disc Received,2,Feb,-1124935.7342657342
+Mav PC 2,Cash Disc Received,3,Mar,-969717.7377622377
+Mav PC 2,Cash Disc Received,4,Apr,-814499.7412587412
+Mav PC 2,Cash Disc Received,5,May,-659281.7447552448
+Mav PC 2,Cash Disc Received,6,Jun,-504063.7482517483
+Mav PC 2,Cash Disc Received,7,Jul,-348845.75174825196
+Mav PC 2,Cash Disc Received,8,Aug,-193627.75524475542
+Mav PC 2,Cash Disc Received,9,Sep,-38409.75874125888
+Mav PC 2,Cash Disc Received,10,Oct,116808.23776223743
+Mav PC 2,Cash Disc Received,11,Nov,272026.234265734
+Mav PC 2,Cash Disc Received,12,Dec,427244.2307692305
+Mav PC 2,Cash Excess,1,Jan,-1295733.5256410253
+Mav PC 2,Cash Excess,2,Feb,-1133989.445221445
+Mav PC 2,Cash Excess,3,Mar,-972245.3648018646
+Mav PC 2,Cash Excess,4,Apr,-810501.2843822843
+Mav PC 2,Cash Excess,5,May,-648757.2039627039
+Mav PC 2,Cash Excess,6,Jun,-487013.1235431235
+Mav PC 2,Cash Excess,7,Jul,-325269.04312354326
+Mav PC 2,Cash Excess,8,Aug,-163524.9627039628
+Mav PC 2,Cash Excess,9,Sep,-1780.8822843823582
+Mav PC 2,Cash Excess,10,Oct,159963.19813519786
+Mav PC 2,Cash Excess,11,Nov,321707.2785547783
+Mav PC 2,Cash Excess,12,Dec,483451.35897435877
+Mav PC 2,Commission Received,1,Jan,-1266857.3717948715
+Mav PC 2,Commission Received,2,Feb,-1110899.001165501
+Mav PC 2,Commission Received,3,Mar,-954940.6305361304
+Mav PC 2,Commission Received,4,Apr,-798982.2599067598
+Mav PC 2,Commission Received,5,May,-643023.8892773893
+Mav PC 2,Commission Received,6,Jun,-487065.5186480186
+Mav PC 2,Commission Received,7,Jul,-331107.14801864815
+Mav PC 2,Commission Received,8,Aug,-175148.77738927747
+Mav PC 2,Commission Received,9,Sep,-19190.406759906793
+Mav PC 2,Commission Received,10,Oct,136767.96386946365
+Mav PC 2,Commission Received,11,Nov,292726.33449883433
+Mav PC 2,Commission Received,12,Dec,448684.705128205
+Mav PC 2,Disc or Reb Received,1,Jan,-1217870.4743589743
+Mav PC 2,Disc or Reb Received,2,Feb,-1070369.0547785547
+Mav PC 2,Disc or Reb Received,3,Mar,-922867.6351981352
+Mav PC 2,Disc or Reb Received,4,Apr,-775366.2156177156
+Mav PC 2,Disc or Reb Received,5,May,-627864.7960372961
+Mav PC 2,Disc or Reb Received,6,Jun,-480363.3764568765
+Mav PC 2,Disc or Reb Received,7,Jul,-332861.95687645697
+Mav PC 2,Disc or Reb Received,8,Aug,-185360.53729603742
+Mav PC 2,Disc or Reb Received,9,Sep,-37859.117715617875
+Mav PC 2,Disc or Reb Received,10,Oct,109642.30186480167
+Mav PC 2,Disc or Reb Received,11,Nov,257143.72144522122
+Mav PC 2,Disc or Reb Received,12,Dec,404645.14102564077
+Mav PC 2,Distribution Income,1,Jan,-1271606.076923077
+Mav PC 2,Distribution Income,2,Feb,-1115732.881118881
+Mav PC 2,Distribution Income,3,Mar,-959859.6853146853
+Mav PC 2,Distribution Income,4,Apr,-803986.4895104895
+Mav PC 2,Distribution Income,5,May,-648113.2937062937
+Mav PC 2,Distribution Income,6,Jun,-492240.097902098
+Mav PC 2,Distribution Income,7,Jul,-336366.902097902
+Mav PC 2,Distribution Income,8,Aug,-180493.70629370632
+Mav PC 2,Distribution Income,9,Sep,-24620.510489510605
+Mav PC 2,Distribution Income,10,Oct,131252.68531468534
+Mav PC 2,Distribution Income,11,Nov,287125.88111888105
+Mav PC 2,Distribution Income,12,Dec,442999.07692307676
+Mav PC 2,Dom. Sales Returns,1,Jan,-39132149.64128203
+Mav PC 2,Dom. Sales Returns,2,Feb,-25336614.17135196
+Mav PC 2,Dom. Sales Returns,3,Mar,-11541078.701421894
+Mav PC 2,Dom. Sales Returns,4,Apr,2254456.7685081735
+Mav PC 2,Dom. Sales Returns,5,May,16049992.238438241
+Mav PC 2,Dom. Sales Returns,6,Jun,29845527.70836831
+Mav PC 2,Dom. Sales Returns,7,Jul,43641063.17829838
+Mav PC 2,Dom. Sales Returns,8,Aug,57436598.648228444
+Mav PC 2,Dom. Sales Returns,9,Sep,71232134.11815852
+Mav PC 2,Dom. Sales Returns,10,Oct,85027669.58808857
+Mav PC 2,Dom. Sales Returns,11,Nov,98823205.05801865
+Mav PC 2,Dom. Sales Returns,12,Dec,112618740.5279487
+Mav PC 2,Domestic Sales,1,Jan,48027538.27256412
+Mav PC 2,Domestic Sales,2,Feb,57753265.754067615
+Mav PC 2,Domestic Sales,3,Mar,67478993.23557112
+Mav PC 2,Domestic Sales,4,Apr,77204720.7170746
+Mav PC 2,Domestic Sales,5,May,86930448.19857809
+Mav PC 2,Domestic Sales,6,Jun,96656175.68008159
+Mav PC 2,Domestic Sales,7,Jul,106381903.16158509
+Mav PC 2,Domestic Sales,8,Aug,116107630.64308858
+Mav PC 2,Domestic Sales,9,Sep,125833358.12459207
+Mav PC 2,Domestic Sales,10,Oct,135559085.60609555
+Mav PC 2,Domestic Sales,11,Nov,145284813.08759907
+Mav PC 2,Domestic Sales,12,Dec,155010540.56910256
+Mav PC 2,Export Sales,1,Jan,50890910.872051276
+Mav PC 2,Export Sales,2,Feb,58652489.18470862
+Mav PC 2,Export Sales,3,Mar,66414067.49736596
+Mav PC 2,Export Sales,4,Apr,74175645.81002331
+Mav PC 2,Export Sales,5,May,81937224.12268063
+Mav PC 2,Export Sales,6,Jun,89698802.43533799
+Mav PC 2,Export Sales,7,Jul,97460380.74799532
+Mav PC 2,Export Sales,8,Aug,105221959.06065267
+Mav PC 2,Export Sales,9,Sep,112983537.37331
+Mav PC 2,Export Sales,10,Oct,120745115.68596736
+Mav PC 2,Export Sales,11,Nov,128506693.99862468
+Mav PC 2,Export Sales,12,Dec,136268272.31128204
+Mav PC 2,Export Sales Returns,1,Jan,-37445483.939743556
+Mav PC 2,Export Sales Returns,2,Feb,-24233326.61145685
+Mav PC 2,Export Sales Returns,3,Mar,-11021169.283170141
+Mav PC 2,Export Sales Returns,4,Apr,2190988.045116566
+Mav PC 2,Export Sales Returns,5,May,15403145.373403274
+Mav PC 2,Export Sales Returns,6,Jun,28615302.70168998
+Mav PC 2,Export Sales Returns,7,Jul,41827460.02997669
+Mav PC 2,Export Sales Returns,8,Aug,55039617.358263396
+Mav PC 2,Export Sales Returns,9,Sep,68251774.68655011
+Mav PC 2,Export Sales Returns,10,Oct,81463932.01483682
+Mav PC 2,Export Sales Returns,11,Nov,94676089.34312353
+Mav PC 2,Export Sales Returns,12,Dec,107888246.67141023
+Mav PC 2,Gross Sales,1,Jan,148150469.3571795
+Mav PC 2,Gross Sales,2,Feb,173875118.56057107
+Mav PC 2,Gross Sales,3,Mar,199599767.7639627
+Mav PC 2,Gross Sales,4,Apr,225324416.9673543
+Mav PC 2,Gross Sales,5,May,251049066.17074588
+Mav PC 2,Gross Sales,6,Jun,276773715.3741375
+Mav PC 2,Gross Sales,7,Jul,302498364.5775291
+Mav PC 2,Gross Sales,8,Aug,328223013.7809207
+Mav PC 2,Gross Sales,9,Sep,353947662.9843123
+Mav PC 2,Gross Sales,10,Oct,379672312.18770385
+Mav PC 2,Gross Sales,11,Nov,405396961.3910955
+Mav PC 2,Gross Sales,12,Dec,431121610.5944871
+Mav PC 2,Income From Brd magt,1,Jan,-1319306.2564102563
+Mav PC 2,Income From Brd magt,2,Feb,-1160142.952214452
+Mav PC 2,Income From Brd magt,3,Mar,-1000979.6480186479
+Mav PC 2,Income From Brd magt,4,Apr,-841816.3438228437
+Mav PC 2,Income From Brd magt,5,May,-682653.0396270396
+Mav PC 2,Income From Brd magt,6,Jun,-523489.7354312355
+Mav PC 2,Income From Brd magt,7,Jul,-364326.4312354312
+Mav PC 2,Income From Brd magt,8,Aug,-205163.12703962717
+Mav PC 2,Income From Brd magt,9,Sep,-45999.822843823116
+Mav PC 2,Income From Brd magt,10,Oct,113163.48135198117
+Mav PC 2,Income From Brd magt,11,Nov,272326.7855477852
+Mav PC 2,Income From Brd magt,12,Dec,431490.0897435893
+Mav PC 2,Income From Delivery,1,Jan,-1228940.9230769228
+Mav PC 2,Income From Delivery,2,Feb,-1079855.5279720277
+Mav PC 2,Income From Delivery,3,Mar,-930770.1328671327
+Mav PC 2,Income From Delivery,4,Apr,-781684.7377622375
+Mav PC 2,Income From Delivery,5,May,-632599.3426573424
+Mav PC 2,Income From Delivery,6,Jun,-483513.94755244744
+Mav PC 2,Income From Delivery,7,Jul,-334428.5524475523
+Mav PC 2,Income From Delivery,8,Aug,-185343.1573426572
+Mav PC 2,Income From Delivery,9,Sep,-36257.7622377621
+Mav PC 2,Income From Delivery,10,Oct,112827.63286713301
+Mav PC 2,Income From Delivery,11,Nov,261913.02797202813
+Mav PC 2,Income From Delivery,12,Dec,410998.423076923
+Mav PC 2,Income From Investmets,1,Jan,-1264241.7435897435
+Mav PC 2,Income From Investmets,2,Feb,-1112330.7296037294
+Mav PC 2,Income From Investmets,3,Mar,-960419.7156177155
+Mav PC 2,Income From Investmets,4,Apr,-808508.7016317016
+Mav PC 2,Income From Investmets,5,May,-656597.6876456876
+Mav PC 2,Income From Investmets,6,Jun,-504686.67365967366
+Mav PC 2,Income From Investmets,7,Jul,-352775.6596736596
+Mav PC 2,Income From Investmets,8,Aug,-200864.64568764577
+Mav PC 2,Income From Investmets,9,Sep,-48953.63170163194
+Mav PC 2,Income From Investmets,10,Oct,102957.38228438213
+Mav PC 2,Income From Investmets,11,Nov,254868.3962703962
+Mav PC 2,Income From Investmets,12,Dec,406779.41025641
+Mav PC 2,Income From Loading,1,Jan,-1273817.6538461535
+Mav PC 2,Income From Loading,2,Feb,-1114225.853146853
+Mav PC 2,Income From Loading,3,Mar,-954634.0524475522
+Mav PC 2,Income From Loading,4,Apr,-795042.2517482516
+Mav PC 2,Income From Loading,5,May,-635450.451048951
+Mav PC 2,Income From Loading,6,Jun,-475858.6503496503
+Mav PC 2,Income From Loading,7,Jul,-316266.8496503497
+Mav PC 2,Income From Loading,8,Aug,-156675.0489510491
+Mav PC 2,Income From Loading,9,Sep,2916.751748251496
+Mav PC 2,Income From Loading,10,Oct,162508.5524475521
+Mav PC 2,Income From Loading,11,Nov,322100.3531468527
+Mav PC 2,Income From Loading,12,Dec,481692.1538461535
+Mav PC 2,Income From Storage,1,Jan,-1247147.2564102563
+Mav PC 2,Income From Storage,2,Feb,-1095015.3613053611
+Mav PC 2,Income From Storage,3,Mar,-942883.4662004662
+Mav PC 2,Income From Storage,4,Apr,-790751.571095571
+Mav PC 2,Income From Storage,5,May,-638619.6759906759
+Mav PC 2,Income From Storage,6,Jun,-486487.7808857809
+Mav PC 2,Income From Storage,7,Jul,-334355.8857808858
+Mav PC 2,Income From Storage,8,Aug,-182223.9906759907
+Mav PC 2,Income From Storage,9,Sep,-30092.09557109559
+Mav PC 2,Income From Storage,10,Oct,122039.79953379952
+Mav PC 2,Income From Storage,11,Nov,274171.69463869464
+Mav PC 2,Income From Storage,12,Dec,426303.5897435895
+Mav PC 2,Income from Bank Returns,1,Jan,-1295623.9615384613
+Mav PC 2,Income from Bank Returns,2,Feb,-1136962.9685314682
+Mav PC 2,Income from Bank Returns,3,Mar,-978301.9755244753
+Mav PC 2,Income from Bank Returns,4,Apr,-819640.9825174824
+Mav PC 2,Income from Bank Returns,5,May,-660979.9895104894
+Mav PC 2,Income from Bank Returns,6,Jun,-502318.99650349654
+Mav PC 2,Income from Bank Returns,7,Jul,-343658.00349650346
+Mav PC 2,Income from Bank Returns,8,Aug,-184997.0104895106
+Mav PC 2,Income from Bank Returns,9,Sep,-26336.017482517753
+Mav PC 2,Income from Bank Returns,10,Oct,132324.97552447533
+Mav PC 2,Income from Bank Returns,11,Nov,290985.9685314682
+Mav PC 2,Income from Bank Returns,12,Dec,449646.96153846104
+Mav PC 2,Inter Co Sales,1,Jan,49232020.21256411
+Mav PC 2,Inter Co Sales,2,Feb,57469363.62179488
+Mav PC 2,Inter Co Sales,3,Mar,65706707.03102564
+Mav PC 2,Inter Co Sales,4,Apr,73944050.44025642
+Mav PC 2,Inter Co Sales,5,May,82181393.84948719
+Mav PC 2,Inter Co Sales,6,Jun,90418737.25871794
+Mav PC 2,Inter Co Sales,7,Jul,98656080.66794871
+Mav PC 2,Inter Co Sales,8,Aug,106893424.07717948
+Mav PC 2,Inter Co Sales,9,Sep,115130767.48641025
+Mav PC 2,Inter Co Sales,10,Oct,123368110.89564101
+Mav PC 2,Inter Co Sales,11,Nov,131605454.30487178
+Mav PC 2,Inter Co Sales,12,Dec,139842797.71410254
+Mav PC 2,Interest Income,1,Jan,-1296489.192307692
+Mav PC 2,Interest Income,2,Feb,-1141515.8846153845
+Mav PC 2,Interest Income,3,Mar,-986542.5769230768
+Mav PC 2,Interest Income,4,Apr,-831569.2692307691
+Mav PC 2,Interest Income,5,May,-676595.9615384615
+Mav PC 2,Interest Income,6,Jun,-521622.65384615376
+Mav PC 2,Interest Income,7,Jul,-366649.34615384624
+Mav PC 2,Interest Income,8,Aug,-211676.0384615385
+Mav PC 2,Interest Income,9,Sep,-56702.73076923075
+Mav PC 2,Interest Income,10,Oct,98270.57692307676
+Mav PC 2,Interest Income,11,Nov,253243.8846153845
+Mav PC 2,Interest Income,12,Dec,408217.19230769225
+Mav PC 2,Listing Fee Income,1,Jan,-1322188.9102564098
+Mav PC 2,Listing Fee Income,2,Feb,-1159096.5326340322
+Mav PC 2,Listing Fee Income,3,Mar,-996004.1550116547
+Mav PC 2,Listing Fee Income,4,Apr,-832911.7773892771
+Mav PC 2,Listing Fee Income,5,May,-669819.3997668995
+Mav PC 2,Listing Fee Income,6,Jun,-506727.02214452205
+Mav PC 2,Listing Fee Income,7,Jul,-343634.64452214446
+Mav PC 2,Listing Fee Income,8,Aug,-180542.26689976687
+Mav PC 2,Listing Fee Income,9,Sep,-17449.889277389273
+Mav PC 2,Listing Fee Income,10,Oct,145642.48834498832
+Mav PC 2,Listing Fee Income,11,Nov,308734.8659673659
+Mav PC 2,Listing Fee Income,12,Dec,471827.2435897433
+Mav PC 2,Misc. Income,1,Jan,-1282721.5897435895
+Mav PC 2,Misc. Income,2,Feb,-1125175.7855477855
+Mav PC 2,Misc. Income,3,Mar,-967629.9813519813
+Mav PC 2,Misc. Income,4,Apr,-810084.1771561771
+Mav PC 2,Misc. Income,5,May,-652538.372960373
+Mav PC 2,Misc. Income,6,Jun,-494992.5687645688
+Mav PC 2,Misc. Income,7,Jul,-337446.7645687645
+Mav PC 2,Misc. Income,8,Aug,-179900.96037296043
+Mav PC 2,Misc. Income,9,Sep,-22355.156177156372
+Mav PC 2,Misc. Income,10,Oct,135190.64801864792
+Mav PC 2,Misc. Income,11,Nov,292736.4522144522
+Mav PC 2,Misc. Income,12,Dec,450282.25641025626
+Mav PC 2,Net Sales,1,Jan,224728102.9382051
+Mav PC 2,Net Sales,2,Feb,223445059.3433799
+Mav PC 2,Net Sales,3,Mar,222162015.74855474
+Mav PC 2,Net Sales,4,Apr,220878972.15372956
+Mav PC 2,Net Sales,5,May,219595928.5589044
+Mav PC 2,Net Sales,6,Jun,218312884.96407923
+Mav PC 2,Net Sales,7,Jul,217029841.36925405
+Mav PC 2,Net Sales,8,Aug,215746797.77442887
+Mav PC 2,Net Sales,9,Sep,214463754.1796037
+Mav PC 2,Net Sales,10,Oct,213180710.58477852
+Mav PC 2,Net Sales,11,Nov,211897666.98995334
+Mav PC 2,Net Sales,12,Dec,210614623.39512816
+Mav PC 2,Other Income,1,Jan,-30794279.03846153
+Mav PC 2,Other Income,2,Feb,-27023560.940559432
+Mav PC 2,Other Income,3,Mar,-23252842.842657335
+Mav PC 2,Other Income,4,Apr,-19482124.74475524
+Mav PC 2,Other Income,5,May,-15711406.646853141
+Mav PC 2,Other Income,6,Jun,-11940688.548951045
+Mav PC 2,Other Income,7,Jul,-8169970.451048948
+Mav PC 2,Other Income,8,Aug,-4399252.353146851
+Mav PC 2,Other Income,9,Sep,-628534.2552447543
+Mav PC 2,Other Income,10,Oct,3142183.8426573426
+Mav PC 2,Other Income,11,Nov,6912901.940559439
+Mav PC 2,Other Income,12,Dec,10683620.038461536
+Mav PC 2,Other Income - Non-Operational,1,Jan,-20510606.769230764
+Mav PC 2,Other Income - Non-Operational,2,Feb,-17994595.447552443
+Mav PC 2,Other Income - Non-Operational,3,Mar,-15478584.125874124
+Mav PC 2,Other Income - Non-Operational,4,Apr,-12962572.804195803
+Mav PC 2,Other Income - Non-Operational,5,May,-10446561.48251748
+Mav PC 2,Other Income - Non-Operational,6,Jun,-7930550.160839161
+Mav PC 2,Other Income - Non-Operational,7,Jul,-5414538.839160841
+Mav PC 2,Other Income - Non-Operational,8,Aug,-2898527.517482519
+Mav PC 2,Other Income - Non-Operational,9,Sep,-382516.19580419734
+Mav PC 2,Other Income - Non-Operational,10,Oct,2133495.1258741245
+Mav PC 2,Other Income - Non-Operational,11,Nov,4649506.447552443
+Mav PC 2,Other Income - Non-Operational,12,Dec,7165517.769230764
+Mav PC 2,Other Income - Operational,1,Jan,-7735936.115384613
+Mav PC 2,Other Income - Operational,2,Feb,-6793545.867132866
+Mav PC 2,Other Income - Operational,3,Mar,-5851155.618881118
+Mav PC 2,Other Income - Operational,4,Apr,-4908765.37062937
+Mav PC 2,Other Income - Operational,5,May,-3966375.122377622
+Mav PC 2,Other Income - Operational,6,Jun,-3023984.8741258737
+Mav PC 2,Other Income - Operational,7,Jul,-2081594.6258741263
+Mav PC 2,Other Income - Operational,8,Aug,-1139204.377622378
+Mav PC 2,Other Income - Operational,9,Sep,-196814.1293706298
+Mav PC 2,Other Income - Operational,10,Oct,745576.1188811176
+Mav PC 2,Other Income - Operational,11,Nov,1687966.367132865
+Mav PC 2,Other Income - Operational,12,Dec,2630356.615384614
+Mav PC 2,Other Income - Vendor Rebate,1,Jan,-2547736.153846153
+Mav PC 2,Other Income - Vendor Rebate,2,Feb,-2235419.6258741254
+Mav PC 2,Other Income - Vendor Rebate,3,Mar,-1923103.0979020975
+Mav PC 2,Other Income - Vendor Rebate,4,Apr,-1610786.5699300696
+Mav PC 2,Other Income - Vendor Rebate,5,May,-1298470.0419580417
+Mav PC 2,Other Income - Vendor Rebate,6,Jun,-986153.5139860138
+Mav PC 2,Other Income - Vendor Rebate,7,Jul,-673836.9860139857
+Mav PC 2,Other Income - Vendor Rebate,8,Aug,-361520.45804195805
+Mav PC 2,Other Income - Vendor Rebate,9,Sep,-49203.930069930386
+Mav PC 2,Other Income - Vendor Rebate,10,Oct,263112.59790209774
+Mav PC 2,Other Income - Vendor Rebate,11,Nov,575429.1258741259
+Mav PC 2,Other Income - Vendor Rebate,12,Dec,887745.6538461535
+Mav PC 2,Other Vendor Support,1,Jan,-1297506.8846153845
+Mav PC 2,Other Vendor Support,2,Feb,-1140357.1783216782
+Mav PC 2,Other Vendor Support,3,Mar,-983207.4720279721
+Mav PC 2,Other Vendor Support,4,Apr,-826057.7657342658
+Mav PC 2,Other Vendor Support,5,May,-668908.0594405595
+Mav PC 2,Other Vendor Support,6,Jun,-511758.3531468533
+Mav PC 2,Other Vendor Support,7,Jul,-354608.6468531471
+Mav PC 2,Other Vendor Support,8,Aug,-197458.94055944076
+Mav PC 2,Other Vendor Support,9,Sep,-40309.23426573444
+Mav PC 2,Other Vendor Support,10,Oct,116840.47202797187
+Mav PC 2,Other Vendor Support,11,Nov,273990.17832167796
+Mav PC 2,Other Vendor Support,12,Dec,431139.8846153843
+Mav PC 2,Prior Period Income,1,Jan,-1253489.4999999995
+Mav PC 2,Prior Period Income,2,Feb,-1096841.227272727
+Mav PC 2,Prior Period Income,3,Mar,-940192.9545454544
+Mav PC 2,Prior Period Income,4,Apr,-783544.6818181816
+Mav PC 2,Prior Period Income,5,May,-626896.409090909
+Mav PC 2,Prior Period Income,6,Jun,-470248.13636363635
+Mav PC 2,Prior Period Income,7,Jul,-313599.86363636376
+Mav PC 2,Prior Period Income,8,Aug,-156951.59090909106
+Mav PC 2,Prior Period Income,9,Sep,-303.31818181835115
+Mav PC 2,Prior Period Income,10,Oct,156344.95454545435
+Mav PC 2,Prior Period Income,11,Nov,312993.2272727268
+Mav PC 2,Prior Period Income,12,Dec,469641.49999999953
+Mav PC 2,Profit - Asset Sale,1,Jan,-1297871.7307692305
+Mav PC 2,Profit - Asset Sale,2,Feb,-1137154.2797202796
+Mav PC 2,Profit - Asset Sale,3,Mar,-976436.8286713286
+Mav PC 2,Profit - Asset Sale,4,Apr,-815719.3776223776
+Mav PC 2,Profit - Asset Sale,5,May,-655001.9265734266
+Mav PC 2,Profit - Asset Sale,6,Jun,-494284.47552447557
+Mav PC 2,Profit - Asset Sale,7,Jul,-333567.02447552467
+Mav PC 2,Profit - Asset Sale,8,Aug,-172849.57342657354
+Mav PC 2,Profit - Asset Sale,9,Sep,-12132.122377622407
+Mav PC 2,Profit - Asset Sale,10,Oct,148585.3286713285
+Mav PC 2,Profit - Asset Sale,11,Nov,309302.7797202794
+Mav PC 2,Profit - Asset Sale,12,Dec,470020.2307692305
+Mav PC 2,Rebate Income,1,Jan,-1329865.679487179
+Mav PC 2,Rebate Income,2,Feb,-1165050.5710955707
+Mav PC 2,Rebate Income,3,Mar,-1000235.4627039623
+Mav PC 2,Rebate Income,4,Apr,-835420.354312354
+Mav PC 2,Rebate Income,5,May,-670605.2459207457
+Mav PC 2,Rebate Income,6,Jun,-505790.1375291373
+Mav PC 2,Rebate Income,7,Jul,-340975.02913752897
+Mav PC 2,Rebate Income,8,Aug,-176159.92074592062
+Mav PC 2,Rebate Income,9,Sep,-11344.812354312278
+Mav PC 2,Rebate Income,10,Oct,153470.29603729607
+Mav PC 2,Rebate Income,11,Nov,318285.4044289044
+Mav PC 2,Rebate Income,12,Dec,483100.51282051275
+Mav PC 2,Rent Received - Inte,1,Jan,-1275997.1794871793
+Mav PC 2,Rent Received - Inte,2,Feb,-1120315.6165501163
+Mav PC 2,Rent Received - Inte,3,Mar,-964634.0536130535
+Mav PC 2,Rent Received - Inte,4,Apr,-808952.4906759906
+Mav PC 2,Rent Received - Inte,5,May,-653270.9277389277
+Mav PC 2,Rent Received - Inte,6,Jun,-497589.36480186484
+Mav PC 2,Rent Received - Inte,7,Jul,-341907.8018648019
+Mav PC 2,Rent Received - Inte,8,Aug,-186226.23892773897
+Mav PC 2,Rent Received - Inte,9,Sep,-30544.67599067604
+Mav PC 2,Rent Received - Inte,10,Oct,125136.88694638689
+Mav PC 2,Rent Received - Inte,11,Nov,280818.4498834498
+Mav PC 2,Rent Received - Inte,12,Dec,436500.0128205125
+Mav PC 2,Revenue - FA Sale,1,Jan,-1307515.8205128203
+Mav PC 2,Revenue - FA Sale,2,Feb,-1144062.3834498832
+Mav PC 2,Revenue - FA Sale,3,Mar,-980608.9463869464
+Mav PC 2,Revenue - FA Sale,4,Apr,-817155.5093240093
+Mav PC 2,Revenue - FA Sale,5,May,-653702.0722610722
+Mav PC 2,Revenue - FA Sale,6,Jun,-490248.6351981353
+Mav PC 2,Revenue - FA Sale,7,Jul,-326795.1981351983
+Mav PC 2,Revenue - FA Sale,8,Aug,-163341.76107226126
+Mav PC 2,Revenue - FA Sale,9,Sep,111.67599067580886
+Mav PC 2,Revenue - FA Sale,10,Oct,163565.11305361288
+Mav PC 2,Revenue - FA Sale,11,Nov,327018.5501165497
+Mav PC 2,Revenue - FA Sale,12,Dec,490471.9871794868
+Mav PC 2,Sales Return,1,Jan,-76577633.58102559
+Mav PC 2,Sales Return,2,Feb,-49569940.78280881
+Mav PC 2,Sales Return,3,Mar,-22562247.984592035
+Mav PC 2,Sales Return,4,Apr,4445444.81362474
+Mav PC 2,Sales Return,5,May,31453137.6118415
+Mav PC 2,Sales Return,6,Jun,58460830.41005829
+Mav PC 2,Sales Return,7,Jul,85468523.20827508
+Mav PC 2,Sales Return,8,Aug,112476216.00649184
+Mav PC 2,Sales Return,9,Sep,139483908.8047086
+Mav PC 2,Sales Return,10,Oct,166491601.60292536
+Mav PC 2,Sales Return,11,Nov,193499294.40114218
+Mav PC 2,Sales Return,12,Dec,220506987.19935894
+Mav PC 2,Service Income,1,Jan,-1295440.0384615383
+Mav PC 2,Service Income,2,Feb,-1140239.304195804
+Mav PC 2,Service Income,3,Mar,-985038.5699300698
+Mav PC 2,Service Income,4,Apr,-829837.8356643356
+Mav PC 2,Service Income,5,May,-674637.1013986014
+Mav PC 2,Service Income,6,Jun,-519436.3671328672
+Mav PC 2,Service Income,7,Jul,-364235.632867133
+Mav PC 2,Service Income,8,Aug,-209034.8986013988
+Mav PC 2,Service Income,9,Sep,-53834.164335664595
+Mav PC 2,Service Income,10,Oct,101366.56993006961
+Mav PC 2,Service Income,11,Nov,256567.30419580382
+Mav PC 2,Service Income,12,Dec,411768.03846153803
+Mav PC 2,Shelf Rental Income,1,Jan,-1306530.3717948715
+Mav PC 2,Shelf Rental Income,2,Feb,-1146915.5466200463
+Mav PC 2,Shelf Rental Income,3,Mar,-987300.7214452212
+Mav PC 2,Shelf Rental Income,4,Apr,-827685.8962703961
+Mav PC 2,Shelf Rental Income,5,May,-668071.0710955709
+Mav PC 2,Shelf Rental Income,6,Jun,-508456.2459207459
+Mav PC 2,Shelf Rental Income,7,Jul,-348841.4207459206
+Mav PC 2,Shelf Rental Income,8,Aug,-189226.5955710956
+Mav PC 2,Shelf Rental Income,9,Sep,-29611.770396270556
+Mav PC 2,Shelf Rental Income,10,Oct,130003.05477855471
+Mav PC 2,Shelf Rental Income,11,Nov,289617.87995337974
+Mav PC 2,Shelf Rental Income,12,Dec,449232.7051282048
+Mav PC 2,Visibility Charges Income,1,Jan,-1245502.9230769228
+Mav PC 2,Visibility Charges Income,2,Feb,-1091722.255244755
+Mav PC 2,Visibility Charges Income,3,Mar,-937941.5874125873
+Mav PC 2,Visibility Charges Income,4,Apr,-784160.9195804194
+Mav PC 2,Visibility Charges Income,5,May,-630380.2517482516
+Mav PC 2,Visibility Charges Income,6,Jun,-476599.5839160839
+Mav PC 2,Visibility Charges Income,7,Jul,-322818.9160839161
+Mav PC 2,Visibility Charges Income,8,Aug,-169038.24825174827
+Mav PC 2,Visibility Charges Income,9,Sep,-15257.580419580452
+Mav PC 2,Visibility Charges Income,10,Oct,138523.08741258737
+Mav PC 2,Visibility Charges Income,11,Nov,292303.7552447552
+Mav PC 2,Visibility Charges Income,12,Dec,446084.4230769228
